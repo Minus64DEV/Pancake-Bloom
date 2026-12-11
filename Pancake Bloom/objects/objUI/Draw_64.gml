@@ -1,0 +1,1 @@
+draw_sprite_ext(sprCombo, combokind, room_width/2, room_height/2+py, 1, 1, rot, -1, op)

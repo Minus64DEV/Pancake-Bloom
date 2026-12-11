@@ -1,0 +1,16 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Classes","order":7,"path":"folders/Classes.yy",},
+    {"name":"Rooms","order":9,"path":"folders/Rooms.yy",},
+    {"name":"Sprites","order":8,"path":"folders/Sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"objPlayer","order":4,"path":"objects/objPlayer/objPlayer.yy",},
+    {"name":"objRecorder","order":3,"path":"objects/objRecorder/objRecorder.yy",},
+    {"name":"objSymbol","order":1,"path":"objects/objSymbol/objSymbol.yy",},
+    {"name":"objUI","order":2,"path":"objects/objUI/objUI.yy",},
+    {"name":"testBGM","order":10,"path":"sounds/testBGM/testBGM.yy",},
+    {"name":"sprHole","order":1,"path":"sprites/sprHole/sprHole.yy",},
+    {"name":"sprSymbols","order":2,"path":"sprites/sprSymbols/sprSymbols.yy",},
+  ],
+}

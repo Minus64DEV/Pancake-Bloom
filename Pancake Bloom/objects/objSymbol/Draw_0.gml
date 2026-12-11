@@ -1,0 +1,1 @@
+draw_sprite_part(sprSymbols, 0, 0, 64*kind, 64, 64, x, y)
